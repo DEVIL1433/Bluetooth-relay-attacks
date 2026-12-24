@@ -1,4 +1,4 @@
-# esp32-ble-proxy
+# Bluetooth-relay-attacks
 
 An ESP32 BLE tool for observing and imitating Bluetooth Low Energy devices: passive advertising capture, spoof detection, and a GATT proxy that mirrors a target's service tree.
 
